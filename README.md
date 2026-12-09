@@ -105,7 +105,7 @@ The project includes a dedicated admin panel.
 |:---|:---|
 | Admin Interface | Web-based Admin Panel |
 | Default Password | `STR`|
-| Security | Change the default password after first login |
+| Access | localhost:20000/admin-panel |
 
 > [!WARNING]
 > Change the default administrator password immediately after your first login. Never expose default credentials in a production deployment.
