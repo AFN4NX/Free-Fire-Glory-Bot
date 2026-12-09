@@ -44,13 +44,13 @@ The project comes with a modern web dashboard and a dedicated admin panel, givin
 
 Your control center for Guild Glory Bot.
 
-![Main Dashboard](assets/dashboard.jpeg)
+![Main Dashboard](assets/dashboard.jpg)
 
 ### ADMIN PANEL
 
 Manage your bot through the dedicated admin interface.
 
-![Admin Panel](assets/admin.jpeg)
+![Admin Panel](assets/admin.jpg)
 
 ---
 
