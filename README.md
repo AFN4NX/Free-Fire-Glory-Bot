@@ -104,7 +104,7 @@ The project includes a dedicated admin panel.
 | Configuration | Details |
 |:---|:---|
 | Admin Interface | Web-based Admin Panel |
-| Default Password | `STR ` (includes trailing space) |
+| Default Password | `STR`|
 | Security | Change the default password after first login |
 
 > [!WARNING]
