@@ -149,6 +149,8 @@ All trademarks, logos, and game-related properties belong to their respective ow
 
 Use this project responsibly and ensure that your usage complies with applicable game rules and terms of service.
 
+Original Source Code by JXE NEXAS [Itz-Jahid-X]
+
 ---
 
 ## ⭐ SUPPORT THE PROJECT
