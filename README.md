@@ -136,7 +136,7 @@ Free-Fire-Glory-Bot/
 ├── requirements.txt
 ├── README.md
 │
-└── ...
+└── ....
 ```
 
 ---
