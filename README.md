@@ -104,7 +104,7 @@ The project includes a dedicated admin panel.
 | Configuration | Details |
 |:---|:---|
 | Admin Interface | Web-based Admin Panel |
-| Default Password | `STR`|
+| Default Password | `HOOK`|
 | Access | localhost:20000/admin-panel |
 
 > [!WARNING]
